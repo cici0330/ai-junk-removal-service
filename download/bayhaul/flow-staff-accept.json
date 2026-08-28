@@ -1,0 +1,103 @@
+{
+  "url": "https://18xl920qvro0n.villa.momenapp.com/n1io93bj5",
+  "output_dir": "./download/bayhaul",
+  "output_file": "demo-flow-staff-accept.webp",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "encode": {
+    "fps": 12,
+    "width": 1280,
+    "quality": 80,
+    "speed": 1.4
+  },
+  "variables": {
+    "email": "hello@momen.app",
+    "password": "momen123",
+    "note": "Crew confirmed for Monday afternoon. See you at 2 PM."
+  },
+  "steps": [
+    {
+      "type": "goto",
+      "waitUntil": "domcontentloaded",
+      "timeout": 90000
+    },
+    {
+      "type": "wait_for",
+      "text": "Staff sign in"
+    },
+    {
+      "type": "pause",
+      "ms": 1800
+    },
+    {
+      "type": "fill",
+      "placeholder": "Staff email",
+      "value": "{{email}}"
+    },
+    {
+      "type": "fill",
+      "placeholder": "Password",
+      "value": "{{password}}"
+    },
+    {
+      "type": "pause",
+      "ms": 900
+    },
+    {
+      "type": "click_text",
+      "text": "Sign in to dispatch"
+    },
+    {
+      "type": "wait_for",
+      "text": "Dispatch dashboard"
+    },
+    {
+      "type": "pause",
+      "ms": 2400
+    },
+    {
+      "type": "click_text",
+      "text": "Open request",
+      "withinText": "cici.bd@momen.app"
+    },
+    {
+      "type": "wait_for",
+      "text": "Request review"
+    },
+    {
+      "type": "pause",
+      "ms": 4000
+    },
+    {
+      "type": "fill",
+      "placeholder": "Optional note for the customer",
+      "value": "{{note}}"
+    },
+    {
+      "type": "pause",
+      "ms": 1200
+    },
+    {
+      "type": "click_text",
+      "text": "Accept request"
+    },
+    {
+      "type": "pause",
+      "ms": 2500
+    },
+    {
+      "type": "reload"
+    },
+    {
+      "type": "wait_for",
+      "text": "accepted",
+      "timeout": 30000
+    },
+    {
+      "type": "pause",
+      "ms": 3000
+    }
+  ]
+}

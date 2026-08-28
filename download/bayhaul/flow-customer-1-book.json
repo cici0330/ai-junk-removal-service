@@ -1,0 +1,238 @@
+{
+  "url": "https://18xl920qvro0n.villa.momenapp.com/",
+  "output_dir": "./download/bayhaul",
+  "output_file": "demo-flow-customer-1-book.webp",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "encode": {
+    "fps": 12,
+    "width": 1280,
+    "quality": 80,
+    "speed": 1.8
+  },
+  "variables": {
+    "email": "cici.bd@momen.app",
+    "password": "momen123",
+    "photo": "/Users/cici/cici-project/ai-junk-removal-service (livestream)/junk-photo-1.jpeg",
+    "description": "Cleaning out the garage this weekend — a pile of stuff in the driveway that needs to go.",
+    "address": "672 11th St, Oakland, CA 94607"
+  },
+  "steps": [
+    {
+      "type": "goto",
+      "waitUntil": "domcontentloaded",
+      "timeout": 90000
+    },
+    {
+      "type": "wait_for",
+      "text": "Clear space. Feel lighter."
+    },
+    {
+      "type": "pause",
+      "ms": 2200
+    },
+    {
+      "type": "click_text",
+      "text": "Get a free estimate"
+    },
+    {
+      "type": "wait_for",
+      "text": "Create your account"
+    },
+    {
+      "type": "pause",
+      "ms": 1400
+    },
+    {
+      "type": "click_text",
+      "text": "Already have an account? Sign in instead."
+    },
+    {
+      "type": "wait_for",
+      "text": "Welcome back"
+    },
+    {
+      "type": "pause",
+      "ms": 900
+    },
+    {
+      "type": "fill",
+      "placeholder": "Email address",
+      "value": "{{email}}"
+    },
+    {
+      "type": "fill",
+      "placeholder": "Password",
+      "value": "{{password}}"
+    },
+    {
+      "type": "pause",
+      "ms": 800
+    },
+    {
+      "type": "click_text",
+      "text": "/^Sign in$/"
+    },
+    {
+      "type": "wait_for",
+      "text": "Your removal requests"
+    },
+    {
+      "type": "pause",
+      "ms": 1600
+    },
+    {
+      "type": "click_text",
+      "text": "New request"
+    },
+    {
+      "type": "wait_for",
+      "text": "Tell us what needs to go"
+    },
+    {
+      "type": "pause",
+      "ms": 800
+    },
+    {
+      "type": "fill",
+      "placeholder": "What should we remove?",
+      "value": "{{description}}"
+    },
+    {
+      "type": "pause",
+      "ms": 700
+    },
+    {
+      "type": "upload",
+      "path": "{{photo}}",
+      "trigger": "img"
+    },
+    {
+      "type": "wait_for_image",
+      "selector": "img",
+      "minWidth": 200,
+      "settleMs": 600
+    },
+    {
+      "type": "pause",
+      "ms": 1800
+    },
+    {
+      "type": "click_text",
+      "text": "Get my quote"
+    },
+    {
+      "type": "wait_for",
+      "text": "Your removal requests"
+    },
+    {
+      "type": "pause",
+      "ms": 1400
+    },
+    {
+      "type": "click_text",
+      "text": "View request"
+    },
+    {
+      "type": "wait_for",
+      "text": "Your removal request"
+    },
+    {
+      "type": "pause",
+      "ms": 1000
+    },
+    {
+      "type": "click_text",
+      "text": "Estimate price"
+    },
+    {
+      "type": "pause",
+      "ms": 18000
+    },
+    {
+      "type": "wait_for",
+      "text": "cubic",
+      "timeout": 60000
+    },
+    {
+      "type": "pause",
+      "ms": 3000
+    },
+    {
+      "type": "fill",
+      "placeholder": "Pickup address",
+      "value": "{{address}}"
+    },
+    {
+      "type": "pause",
+      "ms": 700
+    },
+    {
+      "type": "click_text",
+      "text": "/^\\d{4}\\/\\d{2}\\/\\d{2}$/"
+    },
+    {
+      "type": "pause",
+      "ms": 800
+    },
+    {
+      "type": "click",
+      "role": "button",
+      "name": "/August 24, 2026/"
+    },
+    {
+      "type": "pause",
+      "ms": 800
+    },
+    {
+      "type": "click",
+      "selector": ".select__input-container"
+    },
+    {
+      "type": "pause",
+      "ms": 800
+    },
+    {
+      "type": "click",
+      "role": "option",
+      "name": "2-3",
+      "exact": true
+    },
+    {
+      "type": "pause",
+      "ms": 1000
+    },
+    {
+      "type": "click_text",
+      "text": "Book pickup"
+    },
+    {
+      "type": "pause",
+      "ms": 2500
+    },
+    {
+      "type": "reload"
+    },
+    {
+      "type": "wait_for",
+      "text": "scheduled",
+      "timeout": 30000
+    },
+    {
+      "type": "pause",
+      "ms": 3000
+    }
+  ],
+  "cover": {
+    "file": "cover-landing.png",
+    "after_step": 2,
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "device_scale_factor": 1.5,
+    "wait_ms": 1500
+  }
+}

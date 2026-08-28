@@ -1,0 +1,69 @@
+{
+  "url": "https://bayhaul-junk-removal.vercel.app/",
+  "output_dir": "/Users/cici/cici-project/ai-junk-removal-service (livestream)/download/bayhaul-junk-removal",
+  "output_file": "demo-flow.webp",
+  "viewport": { "width": 1280, "height": 720 },
+  "device_scale_factor": 1.5,
+  "encode": { "fps": 12, "width": 1280, "quality": 80, "speed": 1.6 },
+  "variables": {
+    "username": "jamie.oakland",
+    "password": "haulitaway",
+    "photo": "/Users/cici/cici-project/ai-junk-removal-service (livestream)/junk-photo-1.jpeg",
+    "description": "Cleaning out the garage this weekend and it's all sitting in the driveway now.",
+    "address": "525 South Winchester Blvd, San Jose, CA 95128"
+  },
+  "steps": [
+    { "type": "goto" },
+    { "type": "pause", "ms": 2200 },
+
+    { "type": "click", "role": "link", "name": "/Get my price/i" },
+    { "type": "wait_for", "selector": "#username" },
+    { "type": "pause", "ms": 700 },
+    { "type": "fill", "selector": "#username", "value": "{{username}}" },
+    { "type": "pause", "ms": 400 },
+    { "type": "fill", "selector": "#password", "value": "{{password}}" },
+    { "type": "pause", "ms": 600 },
+    { "type": "click", "role": "button", "name": "/^Sign in$/i" },
+
+    { "type": "wait_for", "text": "Your pickups" },
+    { "type": "pause", "ms": 1800 },
+    { "type": "click", "role": "link", "name": "/New request/i" },
+
+    { "type": "wait_for", "text": "What needs hauling" },
+    { "type": "pause", "ms": 900 },
+    { "type": "upload", "selector": "input[type=file]", "path": "{{photo}}" },
+    { "type": "wait_for_image", "selector": ".dropzone-preview", "minWidth": 100 },
+    { "type": "pause", "ms": 1400 },
+    { "type": "fill", "selector": "#description", "value": "{{description}}" },
+    { "type": "pause", "ms": 1200 },
+    { "type": "click", "role": "button", "name": "/Get my price/i" },
+
+    { "type": "pause", "ms": 1500 },
+    { "type": "wait_for_gone", "text": ["Uploading your photo", "Creating your request", "Our AI is looking at your photo"] },
+    { "type": "wait_for", "text": "Estimated total" },
+    { "type": "pause", "ms": 1200 },
+    { "type": "wait_for", "text": "WHAT OUR AI SPOTTED" },
+    { "type": "pause", "ms": 3200 },
+
+    { "type": "scroll", "text": "Book your pickup", "block": "center" },
+    { "type": "pause", "ms": 1200 },
+    { "type": "click", "selector": "button.slot:has-text(\"11am–12pm\")" },
+    { "type": "pause", "ms": 700 },
+    { "type": "fill", "selector": "#address", "value": "{{address}}" },
+    { "type": "pause", "ms": 900 },
+    { "type": "click", "role": "button", "name": "/Confirm this window/i" },
+
+    { "type": "pause", "ms": 1200 },
+    { "type": "wait_for_gone", "text": ["Finding that address", "Measuring the drive"] },
+    { "type": "wait_for", "text": "Waiting on the crew" },
+    { "type": "pause", "ms": 1000 },
+    { "type": "scroll", "text": "DRIVE FROM YARD", "block": "center" },
+    { "type": "pause", "ms": 3400 }
+  ],
+  "cover": {
+    "file": "cover.png",
+    "after_step": 0,
+    "viewport": { "width": 1280, "height": 720 },
+    "wait_ms": 1500
+  }
+}

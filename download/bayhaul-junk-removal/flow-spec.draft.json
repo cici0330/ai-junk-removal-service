@@ -1,0 +1,25 @@
+{
+  "url": "https://bayhaul-junk-removal.vercel.app/",
+  "output_dir": "/Users/cici/cici-project/ai-junk-removal-service (livestream)/download/bayhaul-junk-removal",
+  "output_file": "demo-flow.webp",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "app_type": "unknown",
+  "variables": {
+    "nickname": "Demo{{timestamp}}"
+  },
+  "steps": [
+    {
+      "type": "goto"
+    },
+    {
+      "type": "pause",
+      "ms": 1500
+    }
+  ],
+  "open_questions": [
+    "确认录屏终点页面（结果页 / leaderboard / caseload 等）"
+  ]
+}

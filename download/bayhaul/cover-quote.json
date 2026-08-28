@@ -1,0 +1,68 @@
+{
+  "url": "https://18xl920qvro0n.villa.momenapp.com/lbm24vclw",
+  "output_dir": "./download/bayhaul",
+  "output_file": "unused.webp",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "variables": {
+    "email": "cici.bd@momen.app",
+    "password": "momen123"
+  },
+  "steps": [
+    {
+      "type": "goto",
+      "waitUntil": "domcontentloaded",
+      "timeout": 90000
+    },
+    {
+      "type": "wait_for",
+      "text": "Welcome back"
+    },
+    {
+      "type": "fill",
+      "placeholder": "Email address",
+      "value": "{{email}}"
+    },
+    {
+      "type": "fill",
+      "placeholder": "Password",
+      "value": "{{password}}"
+    },
+    {
+      "type": "click_text",
+      "text": "/^Sign in$/"
+    },
+    {
+      "type": "wait_for",
+      "text": "Your removal requests"
+    },
+    {
+      "type": "click_text",
+      "text": "View request"
+    },
+    {
+      "type": "wait_for",
+      "text": "Your removal request"
+    },
+    {
+      "type": "wait_for",
+      "text": "cubic"
+    },
+    {
+      "type": "pause",
+      "ms": 1500
+    }
+  ],
+  "cover": {
+    "file": "cover-quote.png",
+    "after_step": 9,
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "device_scale_factor": 1.5,
+    "wait_ms": 2000
+  }
+}

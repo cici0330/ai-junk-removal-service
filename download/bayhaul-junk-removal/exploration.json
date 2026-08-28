@@ -1,0 +1,59 @@
+{
+  "bodyText": "🚛\nBayHaul\nSign in\n🛋️\n📦\n🪑\n♻️\n🌿 Serving the East Bay & Peninsula\nThat pile in the driveway?\nPhotograph it. We'll price it.\n\nBayHaul hauls away furniture, appliances, garage clutter and construction debris across the Bay Area. Send one photo and get an honest number back in about a minute — no site visit, no phone tag.\n\nGet my price →\nI already have a request\n🛏️ 🚪 🧺 🚛 🪴 🧹 📺\nHow a BayHaul pickup works\n\nFour steps, and only one of them needs anything from you.\n\n📸\n1. Show us the pile\n\nSnap one photo of the couch, the garage corner, the curbside heap — whatever needs to go. Add a sentence if you like.\n\n🤖\n2. Get a price, not a callback\n\nOur AI reads the photo, lists what it sees, and puts a real number on it. No walkthrough, no waiting for a quote email.\n\n📅\n3. Pick your hour\n\nChoose a weekday and a one-hour window. We check the drive from our San Leandro yard before we confirm.\n\n♻️\n4. We haul, you forget\n\nOur crew loads it, sweeps up, and takes it to be donated or recycled wherever we can.\n\nStraight pricing, from a photo 🧾\n\nA single-item pickup starts around $95. A half-truck load runs about $350. You see the number and the item list before you commit to anything — and you can walk away.\n\nStart a request\n\nOn the BayHaul crew? Open dispatch\n\nBayHaul Junk Removal · 1400 Fairway Drive, San Leandro, CA 94577 · Mon–Fri 10am–7pm PT",
+  "elements": [
+    {
+      "tag": "a",
+      "type": null,
+      "id": "",
+      "placeholder": null,
+      "accept": null,
+      "text": "🚛 BayHaul",
+      "href": "/"
+    },
+    {
+      "tag": "a",
+      "type": null,
+      "id": "",
+      "placeholder": null,
+      "accept": null,
+      "text": "Sign in",
+      "href": "/login"
+    },
+    {
+      "tag": "a",
+      "type": null,
+      "id": "",
+      "placeholder": null,
+      "accept": null,
+      "text": "Get my price →",
+      "href": "/login"
+    },
+    {
+      "tag": "a",
+      "type": null,
+      "id": "",
+      "placeholder": null,
+      "accept": null,
+      "text": "I already have a request",
+      "href": "/login"
+    },
+    {
+      "tag": "a",
+      "type": null,
+      "id": "",
+      "placeholder": null,
+      "accept": null,
+      "text": "Start a request",
+      "href": "/login"
+    },
+    {
+      "tag": "a",
+      "type": null,
+      "id": "",
+      "placeholder": null,
+      "accept": null,
+      "text": "Open dispatch",
+      "href": "/staff/login"
+    }
+  ]
+}
